@@ -1824,14 +1824,6 @@ $submenu_item_radius: $popup-radius - $space-size;
         background-color: rgba(on($panel-solid, secondary), 0.3);
       }
     }
-
-    .progress {
-      background-gradient-direction: vertical;
-      background-gradient-start: $success;
-      background-gradient-end: $success;
-      border-radius: $corner-radius;
-      box-shadow: none;
-    }
   }
 
   &-item-demands-attention {
